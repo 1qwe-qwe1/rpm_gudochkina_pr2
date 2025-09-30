@@ -1,0 +1,17 @@
+﻿<Window x:Class="gudochkina_pr2.Pages.Ex1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:gudochkina_pr2.Pages"
+        mc:Ignorable="d"
+        Title="Ex1" Height="450" Width="800">
+    <Grid>
+        <TextBlock HorizontalAlignment="Left" Margin="36,27,0,0" TextWrapping="Wrap" Text="Пользователь вводит шестизначное число, определить: сумма первых 3 десятичных цифр равна ли сумме 3 последних десятичных цифр." VerticalAlignment="Top" FontSize="18" Width="736"/>
+        <TextBox x:Name="TextBox" HorizontalAlignment="Left" Margin="181,104,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="136" Height="24" FontSize="18" TextChanged="TextBox_TextChanged" PreviewTextInput="TextBox_PreviewTextInput"/>
+        <TextBlock HorizontalAlignment="Left" Margin="36,104,0,0" TextWrapping="Wrap" Text="Введите число:" VerticalAlignment="Top" FontSize="18"/>
+        <TextBlock x:Name="TextBlock" HorizontalAlignment="Left" Margin="36,182,0,0" TextWrapping="Wrap" Text="Ответ:" VerticalAlignment="Top" FontSize="18"/>
+        <Button Content="Расчитать" HorizontalAlignment="Left" Margin="36,349,0,0" VerticalAlignment="Top" Height="42" Width="127" FontSize="18" Click="Button_Click_1"/>
+
+    </Grid>
+</Window>
